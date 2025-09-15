@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layanan Web Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navbar -->
+    <nav class="bg-blue-600 p-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center text-white">
+            <a href="#" class="text-2xl font-bold">ZION GROUP</a>
+            <ul class="flex space-x-6">
+                <li><a href="#about" class="hover:text-gray-200">Tentang Saya</a></li>
+                <li><a href="#services" class="hover:text-gray-200">Layanan</a></li>
+                <li><a href="#contact" class="hover:text-gray-200">Kontak</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-blue-600 text-white text-center py-20" id="home">
+        <h1 class="text-4xl font-extrabold mb-4">Web Developer Profesional</h1>
+        <p class="text-xl mb-6">Meningkatkan kualitas website Anda dengan layanan terbaik.</p>
+        <a href="#contact" class="bg-white text-blue-600 py-2 px-6 rounded-full font-semibold hover:bg-gray-200">Hubungi Saya</a>
+    </section>
+
+    <!-- About Section -->
+<section id="about" class="py-20 bg-white text-center">
+    <h2 class="text-3xl font-semibold mb-6">Tentang Saya</h2>
+    <div class="flex flex-col items-center justify-center">
+        <img src="image/ART_5350.JPG" alt="Foto Saya" class="w-40 h-40 rounded-full object-cover mb-6">
+        <p class="text-lg max-w-3xl mx-auto">
+            Saya adalah seorang Web Developer dengan pengalaman lebih dari 5 tahun dalam membangun website yang responsif dan user-friendly. 
+            Keahlian saya meliputi HTML, CSS, JavaScript, dan berbagai framework seperti React dan Tailwind CSS.
+        </p>
+    </div>
+</section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50 text-center">
+        <h2 class="text-3xl font-semibold mb-6">Layanan Saya</h2>
+        <div class="max-w-4xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
+            <div class="bg-white p-6 rounded-lg shadow-lg">
+                <h3 class="text-xl font-semibold mb-4">Web Design</h3>
+                <p>Desain website yang menarik dan responsif untuk berbagai perangkat.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-lg">
+                <h3 class="text-xl font-semibold mb-4">Web Development</h3>
+                <p>Membangun website dari awal menggunakan teknologi terbaru dan terbaik.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-lg">
+                <h3 class="text-xl font-semibold mb-4">SEO Optimization</h3>
+                <p>Meningkatkan visibilitas website Anda di mesin pencari dengan teknik SEO terbaru.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-blue-600 text-white text-center">
+        <h2 class="text-3xl font-semibold mb-6">Kontak Saya</h2>
+        <p class="text-lg mb-6">Tertarik bekerja sama? Hubungi saya sekarang untuk mulai proyek Anda.</p>
+        <form action="#" method="POST" class="max-w-lg mx-auto">
+            <div class="mb-4">
+                <input type="text" name="name" placeholder="Nama Anda" class="w-full p-3 rounded-lg border border-gray-300">
+            </div>
+            <div class="mb-4">
+                <input type="email" name="email" placeholder="Email Anda" class="w-full p-3 rounded-lg border border-gray-300">
+            </div>
+            <div class="mb-4">
+                <textarea name="message" rows="4" placeholder="Pesan Anda" class="w-full p-3 rounded-lg border border-gray-300"></textarea>
+            </div>
+            <button type="submit" class="bg-white text-blue-600 py-2 px-6 rounded-full font-semibold hover:bg-gray-200">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-4">
+        <p>&copy; 2025 Exclusive Premium Portal 2. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
